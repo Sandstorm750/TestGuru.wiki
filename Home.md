@@ -1,1 +1,1 @@
-![ER](drive.google.com/open?id=16MGZXHZxN0KXR_FoyXitYbOXYgwV5jaR)
+![ER](https://lh6.googleusercontent.com/MAkjSc9fHjRiGxgJuJ-hABPvGD2G9wGkebiHnPFYeCud1o9VRiB12sym4qO9-IeT8EbxMu1B2k8_4Q=w1213-h872)
