@@ -1,1 +1,0 @@
-![](https://drive.google.com/file/d/16MGZXHZxN0KXR_FoyXitYbOXYgwV5jaR/view?usp=sharing)
